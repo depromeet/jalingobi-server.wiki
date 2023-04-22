@@ -4,8 +4,9 @@
 ![7AD0E174-CF63-40FD-B936-93545F9AC3AF_1_102_o](https://user-images.githubusercontent.com/97580782/233790818-0547b62c-624e-4f67-894b-2da190c1a953.jpeg)
 
 
-## Server 팀원 소개
+## 개발 팀 소개
 
-|[<img src="https://github.com/jjddhh.png" width="200px"/>](https://github.com/jjddhh)|[<img src="https://github.com/ParkJungYoon.png" width="200px"/>](https://github.com/ParkJungYoon) |[<img src="https://github.com/likelasttime.png" width="200px"/>](https://github.com/likelasttime) |
-|:---:|:---:|:---:|
-| ✨ 동호 | 정윤 | 민정 | 
+| Server | Server | Server |  Web  | Web | Web | Web |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|[![](https://github.com/jjddhh.png)](https://github.com/jjddhh)|[![](https://github.com/ParkJungYoon.png)](https://github.com/ParkJungYoon) |[![](https://github.com/likelasttime.png)](https://github.com/likelasttime) | [![](https://github.com/Jay-WKJun.png)](https://github.com/Jay-WKJun)|[![](https://github.com/Na-hyunwoo.png)](https://github.com/Na-hyunwoo)|[![](https://github.com/WooWan.png)](https://github.com/WooWan)|[![](https://github.com/seonjl.png)](https://github.com/seonjl)
+| ✨ 동호 | 정윤 | 민정 | ✨ 경준 | 현우 | 창완 | 진선 |

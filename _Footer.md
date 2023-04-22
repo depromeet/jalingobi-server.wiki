@@ -1,1 +1,1 @@
-[DEPROMEET 13TH - 디자이너와 프로그래머가 만났을 때](https://github.com/depromeet)
+DEPROMEET 13TH

@@ -21,11 +21,11 @@ hotfix : 출시 버전에서 발생한 버그를 수정 하는 브랜치
   - feature의 복잡하고 지저분한 커밋 히스토리를 모두 묶어 완전 새로운 커밋으로 develop 브렌치에 추가하여, develop 브렌치에서 독자적으로 관리할 수 있기 때문입니다. 
   - 일반적으로 머지 후에 feature 브렌치를 삭제해버리는 점을 떠올려 보면, feature 브렌치의 커밋 히스토리를 모두 develop 브렌치에 직접 연관 지어 남길 필요가 없습니다.
 
-- master-develop 브렌치간 머지 
+- main-develop 브렌치간 머지 
   - Rebase and Merge가 유용합니다. 
-  - develop의 내용을 master에 추가할 때에는 별도의 새로운 커밋을 생성할 이유가 없기 때문입니다.
+  - develop의 내용을 main에 추가할 때에는 별도의 새로운 커밋을 생성할 이유가 없기 때문입니다.
 
-- hotfix - develop, hotfix - master 브렌치간 머지 
+- hotfix - develop, hotfix - main 브렌치간 머지 
   - Merge 또는 Squash and Merge 모두 유용합니다. 
   - 때에 따라 골라 사용하면 좋을 것 같습니다. 
   - hotfix 브렌치 작업의 각 커밋 히스토리가 모두 남아야 하는 경우 Merge, 필요 없는 경우 Squash and Merge를 사용하면 됩니다.

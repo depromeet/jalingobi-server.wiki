@@ -2,7 +2,9 @@
 
 ### Branch Naming Convention
 ```
-feat/{Issue_number} or {Feature_name}
+feat/{Issue_number}
+
+ex. feat/#1
 ```
 
 ### Git Flow

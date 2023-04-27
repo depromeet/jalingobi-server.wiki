@@ -5,7 +5,7 @@
 - [코드 컨벤션](https://github.com/depromeet/13th-1team-backend/wiki/Convention#Code-Convention)
 - [커밋 메세지 컨벤션](https://github.com/depromeet/13th-1team-backend/wiki/Convention#Commit-Message-Convention)
 - [Issue 작성 가이드](https://github.com/depromeet/13th-1team-backend/wiki/Issue-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
-- PR 작성 가이드
+- [PR 작성 가이드](https://github.com/depromeet/13th-1team-backend/wiki/PR-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
 ## ☕️ Meeting log
 
@@ -16,5 +16,5 @@
 - [[23.04.22] Meeting log](https://github.com/depromeet/13th-1team-backend/wiki/%5B23.04.22%5D-Meeting-log)
 </details>
 
-## 📚 Etc
+## 📚 Etc.
 - [Reference 모음](https://github.com/depromeet/13th-1team-backend/wiki/Reference-%EB%AA%A8%EC%9D%8C)

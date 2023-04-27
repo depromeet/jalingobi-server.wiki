@@ -17,7 +17,7 @@ perf : 성능 개선
 chore : 그 외 자잘한 수정
 ```
 
-### pull_request_template.md
+### .github/pull_request_template.md
 
 ```
 ## 개요
@@ -28,4 +28,22 @@ chore : 그 외 자잘한 수정
 
 ## 변경로직
 - 내용을 적어주세요.
+```
+
+### .github/CODEOWNERS
+```
+# 모든 파일에 특정 리뷰어를 지정하고 싶다면
+* @리뷰어ID
+
+# *.js 파일에만 특정 리뷰어를 지정하고 싶다면
+*.js @리뷰어ID
+
+# 여러 명
+* @리뷰어ID @리뷰어ID
+```
+
+### .github/auto_assign.yml
+```
+# Set to true to add assignees to pull requests
+addAssignees: author
 ```

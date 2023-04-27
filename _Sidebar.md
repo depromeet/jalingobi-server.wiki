@@ -6,6 +6,7 @@
 - [커밋 메세지 컨벤션](https://github.com/depromeet/13th-1team-backend/wiki/Convention#Commit-Message-Convention)
 - [Issue 작성 가이드](https://github.com/depromeet/13th-1team-backend/wiki/Issue-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - [PR 작성 가이드](https://github.com/depromeet/13th-1team-backend/wiki/PR-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
+- [Git branch 전략](https://github.com/depromeet/13th-1team-backend/wiki/Git-branch-%EC%A0%84%EB%9E%B5)
 
 ## ☕️ Meeting log
 

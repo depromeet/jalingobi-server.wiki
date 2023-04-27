@@ -4,6 +4,7 @@
   - [Gradle 멀티 프로젝트 구성 가이드](https://docs.gradle.org/current/userguide/multi_project_builds.html)
   - [Spring Docs - multi-module](https://spring.io/guides/gs/multi-module/)
   - [실전! 멀티 모듈 프로젝트 구조와 설계 | 인프콘 2022](https://youtu.be/ipDzLJK-7Kc)
+  - [Spring - Gradle 멀티 모듈 프로젝트](https://backtony.github.io/spring/2022-06-02-spring-module-1/)
 - 멀티 모듈 Best Practice
   - [GitHub - Gosrock/DuDoong-Backend: 모두를 위한 새로운 공연 라이프, 두둥!](https://github.com/Gosrock/DuDoong-Backend)
   - [GitHub - depromeet/ygtang-server: ⚡️영감탱 - 빛나는 아이디어를 모아드려요](https://github.com/depromeet/ygtang-server)

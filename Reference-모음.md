@@ -8,8 +8,13 @@
 - 멀티 모듈 Best Practice
   - [GitHub - Gosrock/DuDoong-Backend: 모두를 위한 새로운 공연 라이프, 두둥!](https://github.com/Gosrock/DuDoong-Backend)
   - [GitHub - depromeet/ygtang-server: ⚡️영감탱 - 빛나는 아이디어를 모아드려요](https://github.com/depromeet/ygtang-server)
+- application.yml 관리 (서브모듈)
+  - [Git Submodule 알아보기](https://hudi.blog/git-submodule/)
+  - [7.11 Git 도구 - 서브모듈](https://git-scm.com/book/ko/v2/Git-%EB%8F%84%EA%B5%AC-%EC%84%9C%EB%B8%8C%EB%AA%A8%EB%93%88)
 - DDD 아키텍처
   - [참고 repo](https://github.com/stevescruz/ebarber_backend)
+- 아키텍처
+  - [[도서] 만들면서 배우는 클린 아키텍처](http://www.yes24.com/Product/Goods/105138479)
 - API 문서
   - [OpenAPI Specification을 이용한 더욱 효과적인 API 문서화](https://tech.kakaopay.com/post/openapi-documentation/)
   - [Spring boot Swagger 3.0 적용하기](https://dev-youngjun.tistory.com/258)
@@ -17,5 +22,8 @@
   - [OpenAPI 예시](https://petstore.swagger.io/#/pet/addPet)
 - Git 협업
   - [GitHub의 Merge, Squash and Merge, Rebase and Merge 정확히 이해하기](https://meetup.nhncloud.com/posts/122)
+  - [Git 브랜치 전략 (feat. Git Flow, Github Flow)](https://hudi.blog/git-branch-strategy/)
 - Wiki 활용 방법
   - [Github Wiki 활용하기](https://velog.io/@shyuuuuni/Github-Wiki-%EC%BB%A4%EC%8A%A4%ED%85%80-%ED%95%98%EA%B8%B0)
+- 추천 강의
+  - [[인프런 무료 강의] 실전! 스프링부트 상품-주문 API 개발로 알아보는 TDD](https://www.inflearn.com/course/%EC%8A%A4%ED%94%84%EB%A7%81%EB%B6%80%ED%8A%B8-%EC%8B%A4%EC%A0%84-%EC%83%81%ED%92%88%EC%A3%BC%EB%AC%B8-tdd)

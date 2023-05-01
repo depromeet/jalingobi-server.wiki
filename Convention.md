@@ -11,6 +11,7 @@
 - 주석은 코드 로직이 복잡할 때에 작성
 - 비즈니스 코드는 카멜 케이스
 - 도메인 코드에 setter, 롬복 @Data 금지 (dto 예외)
+- Stream API 사용
 
 ## Commit Message Convention
 ```

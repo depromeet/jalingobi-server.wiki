@@ -15,6 +15,7 @@
   - [참고 repo](https://github.com/stevescruz/ebarber_backend)
 - 아키텍처
   - [[도서] 만들면서 배우는 클린 아키텍처](http://www.yes24.com/Product/Goods/105138479)
+  - [주니어 개발자의 클린 아키텍처 맛보기 | 우아한형제들 기술블로그](https://techblog.woowahan.com/2647/)
 - API 문서
   - [OpenAPI Specification을 이용한 더욱 효과적인 API 문서화](https://tech.kakaopay.com/post/openapi-documentation/)
   - [Spring boot Swagger 3.0 적용하기](https://dev-youngjun.tistory.com/258)

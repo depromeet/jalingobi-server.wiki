@@ -16,6 +16,7 @@
 - [[23.04.15] Meeting log](https://github.com/depromeet/13th-1team-backend/wiki/%5B23.04.15%5D-Meeting-log)
 - [[23.04.22] Meeting log](https://github.com/depromeet/13th-1team-backend/wiki/%5B23.04.22%5D-Meeting-log)
 - [[23.04.27] Meeting log](https://github.com/depromeet/13th-1team-backend/wiki/%5B23.04.27%5D-Meeting-log)
+- [[23.05.05] Meeting log](https://github.com/depromeet/13th-1team-backend/wiki/%5B23.05.05%5D-Meeting-log)
 </details>
 
 ## 📚 Etc.

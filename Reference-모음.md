@@ -30,3 +30,5 @@
   - [[인프런 무료 강의] 실전! 스프링부트 상품-주문 API 개발로 알아보는 TDD](https://www.inflearn.com/course/%EC%8A%A4%ED%94%84%EB%A7%81%EB%B6%80%ED%8A%B8-%EC%8B%A4%EC%A0%84-%EC%83%81%ED%92%88%EC%A3%BC%EB%AC%B8-tdd)
 - 인프라 설계
   - [개발자를 위한 스터디, Toks](https://github.com/depromeet/toks-api)
+- ECS 배포 파이프라인
+  - [AWS ECS로 ECR이미지 배포 자동화 구축하기](https://velog.io/@dnflekf2748/AWS-ECS%EB%A5%BC-ECR%EC%9D%B4%EB%AF%B8%EC%A7%80-%EB%B0%B0%ED%8F%AC-%EC%9E%90%EB%8F%99%ED%99%94-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0#%ED%8C%8C%EC%9D%B4%ED%94%84%EB%9D%BC%EC%9D%B8-%EA%B5%AC%EC%B6%95)

@@ -1,5 +1,6 @@
-## 💸 자린고비(가제)
+## 💸 자린고비
 - [개발 팀 소개](https://github.com/depromeet/13th-1team-backend/wiki#개발-팀-소개)
+- 기술 스택
 
 ## 🤙 Convention
 - [코드 컨벤션](https://github.com/depromeet/13th-1team-backend/wiki/Convention#Code-Convention)

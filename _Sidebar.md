@@ -18,6 +18,14 @@
 - [[23.04.22] Meeting log](https://github.com/depromeet/13th-1team-backend/wiki/%5B23.04.22%5D-Meeting-log)
 - [[23.04.27] Meeting log](https://github.com/depromeet/13th-1team-backend/wiki/%5B23.04.27%5D-Meeting-log)
 - [[23.05.05] Meeting log](https://github.com/depromeet/13th-1team-backend/wiki/%5B23.05.05%5D-Meeting-log)
+- [[23.05.08] Meeting log](https://github.com/depromeet/jalingobi-server/wiki/%5B23.05.08%5D-Meeting-log)
+- [[23.05.10] Meeting log](https://github.com/depromeet/jalingobi-server/wiki/%5B23.05.10%5D-Meeting-log)
+</details>
+
+<details>
+<summary>1차 배포(~23.06.)</summary>
+
+- [[23.05.17] Meeting log](https://github.com/depromeet/jalingobi-server/wiki/%5B23.05.17%5D-Meeting-log)
 </details>
 
 ## 📚 Etc.

@@ -28,3 +28,15 @@ chore: 그 외 자잘한 수정
 remove: 파일을 삭제하는 작업만 수행한 경우
 breaking change: 커다란 api 변경
 ```
+
+## Merge Commit Message Convention
+
+> `feature` > `dev` merge 시 발생하는 커밋 메시지 컨벤션
+
+1. squash and merge
+2. 커밋 메시지는 `prefix: {작업 내용} (#PR번호)`
+3. 메시지 바디에는 커밋 내역
+
+ex.
+
+![스크린샷 2023-05-20 오후 12 34 07](https://github.com/depromeet/jalingobi-server/assets/97580782/9b459c08-53bc-4619-9821-1a45990d0cfe)

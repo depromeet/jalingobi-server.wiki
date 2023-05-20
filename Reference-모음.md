@@ -8,6 +8,7 @@
 - 멀티 모듈 Best Practice
   - [GitHub - Gosrock/DuDoong-Backend: 모두를 위한 새로운 공연 라이프, 두둥!](https://github.com/Gosrock/DuDoong-Backend)
   - [GitHub - depromeet/ygtang-server: ⚡️영감탱 - 빛나는 아이디어를 모아드려요](https://github.com/depromeet/ygtang-server)
+  - [GitHub - depromeet/coQuality: 수준 높은 글을 보고~ 쓰고~❗ 코컬리티에서 ~~~](https://github.com/depromeet/coQuality)
 - application.yml 관리 (서브모듈)
   - [Git Submodule 알아보기](https://hudi.blog/git-submodule/)
   - [7.11 Git 도구 - 서브모듈](https://git-scm.com/book/ko/v2/Git-%EB%8F%84%EA%B5%AC-%EC%84%9C%EB%B8%8C%EB%AA%A8%EB%93%88)

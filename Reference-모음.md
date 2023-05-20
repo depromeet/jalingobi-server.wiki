@@ -13,7 +13,7 @@
   - [Git Submodule 알아보기](https://hudi.blog/git-submodule/)
   - [7.11 Git 도구 - 서브모듈](https://git-scm.com/book/ko/v2/Git-%EB%8F%84%EA%B5%AC-%EC%84%9C%EB%B8%8C%EB%AA%A8%EB%93%88)
 - DDD 아키텍처
-  - [참고 repo](https://github.com/stevescruz/ebarber_backend)
+  - [GitHub - stevescruz/ebarber_backend](https://github.com/stevescruz/ebarber_backend)
 - 아키텍처
   - [[도서] 만들면서 배우는 클린 아키텍처](http://www.yes24.com/Product/Goods/105138479)
   - [주니어 개발자의 클린 아키텍처 맛보기 | 우아한형제들 기술블로그](https://techblog.woowahan.com/2647/)

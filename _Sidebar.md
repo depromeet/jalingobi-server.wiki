@@ -1,5 +1,5 @@
 ## 💸 자린고비
-- [개발 팀 소개](https://github.com/depromeet/13th-1team-backend/wiki#개발-팀-소개)
+- [서버 팀 소개](https://github.com/depromeet/13th-1team-backend/wiki#개발-팀-소개)
 - 기술 스택
 
 ## 🤙 Convention

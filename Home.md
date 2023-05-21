@@ -10,3 +10,4 @@
 |:---:|:---:|:---:|
 |[<img src="https://github.com/jjddhh.png" width="150px"/>](https://github.com/jjddhh)|[<img src="https://github.com/ParkJungYoon.png" width="150px"/>](https://github.com/ParkJungYoon) |[<img src="https://github.com/likelasttime.png" width="150px"/>](https://github.com/likelasttime) |
 | ✨ 동호 | 정윤 | 민정 |
+| 디프만 공식 강하늘 | 자칭 비타민^__^ | 알잘딱깔센 |

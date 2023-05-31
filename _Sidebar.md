@@ -1,6 +1,7 @@
 ## 💸 자린고비
 - [서버 팀 소개](https://github.com/depromeet/13th-1team-backend/wiki#개발-팀-소개)
 - 기술 스택
+- [중간 발표 자료](https://github.com/depromeet/jalingobi-server/wiki/%5B8%EC%A3%BC%EC%B0%A8%5D-%EC%A4%91%EA%B0%84%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C)
 
 ## 🤙 Convention
 - [코드 컨벤션](https://github.com/depromeet/13th-1team-backend/wiki/Convention#Code-Convention)
